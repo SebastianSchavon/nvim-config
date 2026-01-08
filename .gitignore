@@ -1,0 +1,11 @@
+# Neovim
+lazy-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.swp
+*.swo
+*~
